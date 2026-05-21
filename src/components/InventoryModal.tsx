@@ -32,7 +32,7 @@ export default function InventoryModal({
 
   return (
     <div className="fixed inset-0 z-50 flex items-end sm:items-center justify-center p-0 sm:p-4 bg-black/50 backdrop-blur-sm">
-      <div className="bg-white rounded-t-2xl sm:rounded-2xl shadow-xl w-full max-w-lg max-h-[90vh] sm:max-h-[min(800px,90vh)] flex flex-col overflow-hidden animate-in slide-in-from-bottom sm:zoom-in duration-200">
+      <div className="bg-white rounded-t-2xl sm:rounded-2xl shadow-xl w-full max-w-lg max-h-[90vh] sm:max-h-[min(800px,90vh)] flex flex-col overflow-hidden animate-in slide-in-from-bottom sm:zoom-in duration-200 mx-0 sm:mx-4">
         <div className="flex items-center justify-between p-4 sm:p-6 border-b border-gray-100 shrink-0">
           <h2 className="text-xl font-bold text-gray-900">
             {editingItem ? "Edit Item" : "Add New Item"}

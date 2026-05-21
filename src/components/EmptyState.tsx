@@ -6,7 +6,7 @@ interface EmptyStateProps {
 
 export default function EmptyState({ onAddClick }: EmptyStateProps) {
   return (
-    <div className="bg-white rounded-xl border border-dashed border-gray-300 p-12 text-center">
+    <div className="bg-white rounded-xl border border-dashed border-gray-300 p-6 sm:p-12 text-center">
       <div className="bg-blue-50 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
         <Package className="w-8 h-8 text-blue-500" />
       </div>
