@@ -15,14 +15,14 @@ export default function InventoryCards({ items, onEdit, onDelete }: InventoryCar
       {items.map((item) => (
         <div
           key={item.id}
-          className="bg-white rounded-xl shadow-sm border border-gray-200 overflow-hidden hover:shadow-md transition-shadow"
+          className="group bg-white rounded-xl shadow-sm border border-gray-200 overflow-hidden hover:-translate-y-1 hover:shadow-lg hover:border-gray-300 transition-all duration-200"
         >
           <div className="aspect-video relative bg-gray-100 flex items-center justify-center overflow-hidden">
             {item.imageUrl ? (
               <img
                 src={item.imageUrl}
                 alt={item.name}
-                className="w-full h-full object-cover"
+                className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-200"
               />
             ) : (
               <Package className="w-12 h-12 text-gray-300" />
